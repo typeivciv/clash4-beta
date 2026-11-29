@@ -526,7 +526,7 @@
       "milestone": "M3",
       "origin": "historical browser workflows; user phone evidence",
       "source": ".github/workflows/capture-timing.yml",
-      "evidence": "historical workflows; not rerun this audit",
+      "evidence": "existing browser workflows; first audit PR install failure 46230027124; corrected pinned environment pending rerun",
       "acceptance": "Actual current candidate Chromium/WebKit/Firefox transport, terminal flow and timings recorded with artifacts; separate provider-dependent network results from deterministic rules."
     },
     {

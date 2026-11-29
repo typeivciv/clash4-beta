@@ -19,6 +19,7 @@ Severity: P0 = privacy/correctness/release gate, P1 = core usability/maintainabi
 | F-13 | P2 / requested work incomplete | Five current themes exist, but no distinct psychedelic green/purple treatment. Procedural music exists; long-listening space-style audio request has not been auditioned/accepted. | Keep THEME-02/AUDIO-02 open; compare design/audio samples with owner before completion claim. |
 | F-14 | P1 / governed in candidate | Requirements and historic completion claims were scattered among chats, root docs and workflow outputs; no reconciled acceptance register. | 63-item register, generated matrix, ADRs, roadmap and durable evidence now established. |
 | F-15 | P3 / explicitly deferred | No accounts/ranking/public lobby/tournaments, puzzle library, versioned replay export, full localization, installable/cold-offline app or host migration. These are opportunities, not evidence private v1 must grow into a platform. | Keep visible in M5; require individual scope/value/cost decision. |
+| F-16 | P1 / corrected configuration, rerun required | Fresh PR browser job failed before tests: floating runner selected Ubuntu 26.04, unsupported by pinned Playwright 1.55.0. Install also reported a high tool dependency advisory; primary disclosure concerns macOS browser reinstall scripts, not a demonstrated app exploit. | Pin all browser workflows to Ubuntu 24.04 / Node 22 / Playwright 1.56.1; record new CI outcomes separately from phone results. |
 
 ## Numbered visual audit of current live desktop flow
 

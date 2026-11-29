@@ -24,3 +24,7 @@ Then M3: browser/phone full-match capture/replay/rematch, resume/host-loss, cros
 ## Resume instructions
 
 Read this checkpoint, requirements.json, FINDINGS and latest git status/source. Re-run only checks warranted by changes/evidence, update affected IDs and actual reports, and continue the next dependency-appropriate milestone. Do not rebuild a new app or infer that old incident reports mean current connections are failing again. Generated CAPABILITIES.md must be rebuilt if requirements.json changes. Keep all authoritative work in this repository.
+
+## CI follow-up during publication
+
+PR39 first browser run 46230027124 failed at dependency installation on Ubuntu 26.04; no browser test ran. The audit follow-up corrects all three browser workflow environments to Ubuntu 24.04, Node 22, Playwright 1.56.1, retaining the same game/test assertions. It also removes the older installer dependency advisory. See TOOLS and F-16 for evidence and exact risk scope. New browser run outcomes remain separate from the local 34-suite report and owner phone tests.
