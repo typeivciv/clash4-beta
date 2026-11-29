@@ -1,0 +1,26 @@
+# Development checkpoint
+
+Audit date: 2026-11-28 America/Chicago. Recovered baseline main: `6251d0118a3f6eec4afe5c42d058fe5d4dbb0705`. Existing tag `clash4-v1-rc1`: `fd84f2840b0358ca89d6cf545d7a96b33d6cbf43`. Runtime browser identity remains Multiplayer Alpha 0.20.11; root/package/VERSION drift remains open.
+
+## Completed and verified
+
+- Current source/history and relevant prior-chat/document intent reconciled; full raw-history recovery is not claimed.
+- 63 requirements recorded with origins/acceptance/status/milestone, generated matrix, architecture/decisions/roadmap/benchmarks and competitor/tool review.
+- Baseline all 32 Node suites passed; actual source inventory and six current-live desktop screenshots retained.
+- Spectator Decoy event leak reproduced with new production-payload assertion before correction. Fixed only viewer argument in source module 36; player behavior, game rules, networking and final reveal preserved.
+- Added eight spectator scenarios and 40 deterministic rule fixtures. Candidate auto-discovery runs 34 Node suites plus source syntax, generated build identity and matrix validation. See candidate-tests.json for actual result; an unrun/failed report must not be described as passed.
+- Generic verification workflow covers every PR/main push, without runtime npm dependencies. This improves coverage but does not repair all old RC/browser jobs.
+
+## Preserved working behavior
+
+User-reported phone/device/network connectivity, original GitHub-based hosting, original Solo shell and all current gameplay/AI/timing settings, link/QR/manual flow, player colors/themes and existing rematch/review code. No hosted draft merged, paid service provisioned, public root redirected or major architecture replaced.
+
+## Open gates / next task
+
+Start M2: inspect and fix screenshot 05 sidebar text collision, then verify screenshots at desktop/small viewport/zoom; reconcile Back/lobby/rematch labels and actual-candidate release job. Address keyboard/modal/live-board semantics with actual accessibility checks. Present canonical route/promotion and controller-ownership decisions before changing them.
+
+Then M3: browser/phone full-match capture/replay/rematch, resume/host-loss, cross-mode canonical fixtures, newcomer study, performance/AI knowledge, storage/hostile inputs, dependency notices, theme and audio acceptance. Current audit did not rerun real WebRTC browser E2E or physical phones. Use owner reports for the passed phone joins and mark remaining scenarios unrun.
+
+## Resume instructions
+
+Read this checkpoint, requirements.json, FINDINGS and latest git status/source. Re-run only checks warranted by changes/evidence, update affected IDs and actual reports, and continue the next dependency-appropriate milestone. Do not rebuild a new app or infer that old incident reports mean current connections are failing again. Generated CAPABILITIES.md must be rebuilt if requirements.json changes. Keep all authoritative work in this repository.

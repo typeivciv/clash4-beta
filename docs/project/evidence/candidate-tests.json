@@ -1,0 +1,1485 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-11-29T05:35:48.294Z",
+  "runtime": "v24.22.3",
+  "baseline_commit": "6251d0118a3f6eec4afe5c42d058fe5d4dbb0705",
+  "scope": "Syntax, generated drift, requirement register and discovered Node suites. Not browser/physical-device E2E.",
+  "checks": [
+    {
+      "label": "syntax server/direct-signal-store.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "server/direct-signal-store.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.056,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax server/duel-server.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "server/duel-server.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.063,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/10-rules.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/10-rules.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.051,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/12-duel-projection.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/12-duel-projection.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.053,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/13-duel-client.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/13-duel-client.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.06,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/14-duel-bindings.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/14-duel-bindings.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.056,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/15-duel-local-core.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/15-duel-local-core.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.057,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/16-duel-direct-webrtc.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/16-duel-direct-webrtc.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.062,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/17-duel-pass-play.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/17-duel-pass-play.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.054,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/18-duel-router.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/18-duel-router.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.096,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/19-duel-nearby-qr.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/19-duel-nearby-qr.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.053,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/20-duel-turn-alpha.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/20-duel-turn-alpha.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.058,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/21-duel-colors-share.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/21-duel-colors-share.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.062,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/22-duel-postmatch.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/22-duel-postmatch.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.054,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/23-duel-alpha-tester.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/23-duel-alpha-tester.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.053,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/24-easy-learning.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/24-easy-learning.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.05,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/25-gameplay-flow.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/25-gameplay-flow.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.055,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/26-learner-ux.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/26-learner-ux.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.056,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/27-theme-music.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/27-theme-music.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.056,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/28-gameplay-v3.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/28-gameplay-v3.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.052,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/29-ui-consistency.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/29-ui-consistency.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.056,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/30-screen-consistency.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/30-screen-consistency.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.054,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/31-direct-chat.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/31-direct-chat.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.055,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/32-ios-chat-keyboard.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/32-ios-chat-keyboard.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.05,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/33-direct-chat-v2.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/33-direct-chat-v2.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.051,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/34-peer-room-foundation.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/34-peer-room-foundation.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.05,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/35-peer-room-hardening.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/35-peer-room-hardening.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.054,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/36-peer-room-match.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/36-peer-room-match.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.053,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/37-peer-room-runtime.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/37-peer-room-runtime.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.053,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/38-peer-room-polish.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/38-peer-room-polish.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.052,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/39-peer-room-presentation.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/39-peer-room-presentation.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.052,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/40-peer-room-transaction.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/40-peer-room-transaction.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.055,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/41-peer-room-presentation-sync.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/41-peer-room-presentation-sync.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.049,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/42-peer-room-recovery-nav.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/42-peer-room-recovery-nav.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.055,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/43-peer-room-render-sync.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/43-peer-room-render-sync.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.056,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/44-drop-rendering.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/44-drop-rendering.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.056,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/46-connection-diagnostics.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/46-connection-diagnostics.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.052,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax src/js/47-capture-presentation.js",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "src/js/47-capture-presentation.js"
+      ],
+      "exit_code": 0,
+      "seconds": 0.056,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/playtest-capture-timing.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/playtest-capture-timing.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.053,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/playtest-drop-paint.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/playtest-drop-paint.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.057,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/playtest-github-multiplayer-comparison.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/playtest-github-multiplayer-comparison.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.054,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/playtest-peer-room-presentation-sync.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/playtest-peer-room-presentation-sync.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.055,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/playtest-peer-room-recovery-nav.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/playtest-peer-room-recovery-nav.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.059,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-capture-presentation.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-capture-presentation.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.055,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-direct-chat-generated.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-direct-chat-generated.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.053,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-direct-chat-v2-generated.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-direct-chat-v2-generated.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.051,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-direct-chat-v2.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-direct-chat-v2.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.072,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-direct-chat.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-direct-chat.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.058,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-direct-connection-diagnostics.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-direct-connection-diagnostics.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.06,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-direct-duel-soak.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-direct-duel-soak.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.051,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-direct-retry-isolation.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-direct-retry-isolation.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.052,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-direct-signaling.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-direct-signaling.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.055,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-duel-clash-presentation.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-duel-clash-presentation.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.059,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-duel-client-contract.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-duel-client-contract.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.054,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-duel-local-core.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-duel-local-core.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.058,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-duel-mode-contract.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-duel-mode-contract.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.062,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-duel-server-history.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-duel-server-history.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.054,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-duel-theme-events.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-duel-theme-events.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.054,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-gameplay-flow.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-gameplay-flow.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.062,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-gameplay-v3.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-gameplay-v3.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.052,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-ios-chat-keyboard-generated.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-ios-chat-keyboard-generated.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.057,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-ios-chat-keyboard.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-ios-chat-keyboard.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.052,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-peer-room-hardening.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-peer-room-hardening.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.061,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-peer-room-match-soak.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-peer-room-match-soak.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.051,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-peer-room-match.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-peer-room-match.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.051,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-peer-room-polish.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-peer-room-polish.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.052,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-peer-room-presentation-sync.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-peer-room-presentation-sync.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.053,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-peer-room-presentation.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-peer-room-presentation.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.058,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-peer-room-recovery-nav.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-peer-room-recovery-nav.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.058,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-peer-room-runtime.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-peer-room-runtime.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.052,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-peer-room-scheduler.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-peer-room-scheduler.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.053,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-peer-room-transaction.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-peer-room-transaction.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.057,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-private-duel-build.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-private-duel-build.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.054,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-release-rules-fixtures.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-release-rules-fixtures.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.057,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-screen-consistency.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-screen-consistency.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.052,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-spectator-decoy-privacy.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-spectator-decoy-privacy.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.054,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tests/test-ui-consistency.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tests/test-ui-consistency.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.061,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tools/build-capability-matrix.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tools/build-capability-matrix.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.058,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "syntax tools/verify-project.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--check",
+        "tools/verify-project.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.059,
+      "stdout": "",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "capability register and generated matrix",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tools/build-capability-matrix.mjs",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 0.059,
+      "stdout": "PASS capability register: 63 unique IDs; matrix current\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "alpha build",
+      "command": [
+        "python3",
+        "tools/build_duel_modes_alpha.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.065,
+      "stdout": "Built private-duel-alpha.html (269367 chars) from frozen public index + canonical Duel modules\nBuilt Multiplayer Alpha 0.20.11 with Direct Duel P2P chat, Universal Chat v2, mobile keyboard handling, five world themes, world-reactive events, Gameplay UI v3, consistency repairs, and procedural music into private-duel-alpha.html and multiplayer-alpha.html\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "generated artifacts have no drift",
+      "exit_code": 0,
+      "before": {
+        "private-duel-alpha.html": "8d4f84e76c62298f70758bccf885f045382e8e80fc7d19c35db239219edc7536",
+        "multiplayer-alpha.html": "8d4f84e76c62298f70758bccf885f045382e8e80fc7d19c35db239219edc7536"
+      },
+      "after": {
+        "private-duel-alpha.html": "8d4f84e76c62298f70758bccf885f045382e8e80fc7d19c35db239219edc7536",
+        "multiplayer-alpha.html": "8d4f84e76c62298f70758bccf885f045382e8e80fc7d19c35db239219edc7536"
+      }
+    },
+    {
+      "label": "tests/test-capture-presentation.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-capture-presentation.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.102,
+      "stdout": "PASS capture presentation: 24 canonical fixture/viewer/clock combinations, per-clash removal, final boards, cancellation, callback races, decoy and spectator privacy\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-direct-chat-generated.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-direct-chat-generated.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.06,
+      "stdout": "PASS generated Direct social/resume package: chat UI + mobile lifecycle transport recovery + host snapshot resync\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-direct-chat-v2-generated.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-direct-chat-v2-generated.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.058,
+      "stdout": "PASS generated Universal Chat + Peer Room loader: cross-platform chat remains isolated while Multiplayer Foundation 0.19 loads as an experimental source module\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-direct-chat-v2.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-direct-chat-v2.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.058,
+      "stdout": "PASS Universal Chat + Multiplayer Foundation 0.19: simulated 4-seat authority, full-room rejection, seat reclaim, private projection isolation, authoritative chat, reconnect hooks, and host persistence stay outside gameplay rules\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-direct-chat.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-direct-chat.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.058,
+      "stdout": "PASS Direct Duel social/resume 0.18.5: P2P chat isolation + mobile background heartbeat, signaling reconnect, transport rebuild, host snapshot resync\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-direct-connection-diagnostics.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-direct-connection-diagnostics.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.06,
+      "stdout": "PASS connection evidence: selected route, candidate types and ICE errors without addresses or payloads; bounded history survives closed attempts\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-direct-duel-soak.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-direct-duel-soak.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.715,
+      "stdout": "PASS Direct Duel soak: 500 complete games, 10818 moves, 4098 combats, 1725 decoy contacts, 496 connect4, 4 clashmates, 0 draws, H wins 256, A wins 244, max 45 moves\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-direct-retry-isolation.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-direct-retry-isolation.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.062,
+      "stdout": "PASS Direct retry isolation: retired packets, close, ICE and broker events cannot mutate a replacement session\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-direct-signaling.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-direct-signaling.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.206,
+      "stdout": "PASS one-scan Direct signaling / token isolation / state-blind contract\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-duel-clash-presentation.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-duel-clash-presentation.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.051,
+      "stdout": "PASS clash presentation regression: 12 outcome cases + canonical symbols + responsive/theme/capture contracts\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-duel-client-contract.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-duel-client-contract.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.056,
+      "stdout": "PASS duel client monotonic/order/recovery contract\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-duel-local-core.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-duel-local-core.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.225,
+      "stdout": "PASS local Duel authority (7500 moves, 0 combats, 300 games)\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-duel-mode-contract.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-duel-mode-contract.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.064,
+      "stdout": "PASS Multiplayer Alpha 0.20.11: five independent world themes + player colors + learner/networking contracts\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-duel-server-history.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-duel-server-history.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.226,
+      "stdout": "PASS duel server update history / ordered catch-up / Fog projection\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-duel-theme-events.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-duel-theme-events.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.054,
+      "stdout": "PASS theme event states: five world-reactive clash/result palettes with independent player ownership colors\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-gameplay-flow.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-gameplay-flow.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.058,
+      "stdout": "PASS gameplay flow: AI→player Easy 850ms / learning 1150ms; capture hold 950ms / 1350ms; audited 292px HUD hierarchy\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-gameplay-v3.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-gameplay-v3.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.076,
+      "stdout": "PASS Gameplay UI v3.0.18.1: board-first controls preserved; legacy clash fighter symbols protected\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-ios-chat-keyboard-generated.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-ios-chat-keyboard-generated.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.057,
+      "stdout": "PASS generated mobile Direct Chat keyboard package: input-tap activation + viewport-safe ordering\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-ios-chat-keyboard.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-ios-chat-keyboard.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.058,
+      "stdout": "PASS mobile Direct Chat keyboard 0.18.7: input-tap keyboard activation, visualViewport tracking, safe-area support, no forced keyboard on open\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-peer-room-hardening.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-peer-room-hardening.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.059,
+      "stdout": "PASS Peer Room 0.19.1 Remove Player hardening: host captures, removes, and closes guest transport without relying on guest cleanup\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-peer-room-match-soak.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-peer-room-match-soak.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.159,
+      "stdout": "PASS Peer Room shared-match soak: 160 complete matches, 4000 moves, 0 combats, 40 serialized host recoveries, zero Fog leaks\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-peer-room-match.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-peer-room-match.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.062,
+      "stdout": "PASS Peer Room 0.20 shared-match contract: persistent lobby, P1/P2 host authority, Fog-safe spectators, return-to-lobby lifecycle, host recovery snapshot, and deferred join UI\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-peer-room-polish.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-peer-room-polish.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.056,
+      "stdout": "PASS Peer Room 0.20.2 polish: seat-owned distinct colors, immediate P2 drop preview with authoritative reconciliation, persisted host color restore, and persistent Return-to-Lobby navigation\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-peer-room-presentation-sync.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-peer-room-presentation-sync.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.061,
+      "stdout": "PASS Peer Room 0.20.6 presentation sync contract: PREPARE/READY/GO receipt gating, NTP-style clock sampling, absolute rAF-driven drop/commit/event timing, canonical event rendering, and canonical-rule isolation.\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-peer-room-presentation.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-peer-room-presentation.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.062,
+      "stdout": "PASS Peer Room 0.20.3 presentation: P1/P2 share drop-event sequencing, optimistic P2 drops reconcile without replay, and live controls cannot collide with the turn banner\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-peer-room-recovery-nav.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-peer-room-recovery-nav.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.061,
+      "stdout": "PASS Peer Room 0.20.7 recovery/nav: stale WebRTC attempts are retired, retries are single-flight, welcome resets recovery, manual retry is exposed, and Back routing stays outside canonical gameplay\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-peer-room-runtime.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-peer-room-runtime.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.056,
+      "stdout": "PASS Peer Room 0.20.1: live gameplay cannot reach hosted-server Duel and universal room chat routes host/guest traffic correctly\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-peer-room-scheduler.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-peer-room-scheduler.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.059,
+      "stdout": "PASS dual-clock scheduler: stalled timers/frames, early callbacks, exactly-once dispatch, replacement and cancellation.\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-peer-room-transaction.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-peer-room-transaction.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.062,
+      "stdout": "PASS Peer Room 0.20.4 transaction: host and P2 each render exactly one drop per move, remote drops commit after presentation, and rematch stays in the room\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-private-duel-build.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-private-duel-build.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.083,
+      "stdout": "PASS generated Multiplayer Alpha 0.20.11 screen-consistency package (256 unique DOM ids, 6 script blocks; clash symbols preserved)\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-release-rules-fixtures.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-release-rules-fixtures.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.069,
+      "stdout": "PASS 40 release rules fixtures: both seats, all RPS/Decoy outcomes, chain, Fortified, Critical Defense, Decoy wins, rejection and exhaustion\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-screen-consistency.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-screen-consistency.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.057,
+      "stdout": "PASS screen consistency 0.20.11: Home/Setup/Coin/Multiplayer focus, mode-aware Help, result focus, one tester modal, mobile Help geometry\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-spectator-decoy-privacy.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-spectator-decoy-privacy.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.071,
+      "stdout": "PASS spectator privacy: 8 real combat payloads, both seats, Decoy contacts, normal reveals, terminal boards\n",
+      "stderr": "",
+      "error": null
+    },
+    {
+      "label": "tests/test-ui-consistency.mjs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/test-ui-consistency.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 0.061,
+      "stdout": "PASS UI consistency 0.18.2: coin back-flow reset, true Home reset, equal Decoy geometry, themed coin contrast, 1366x768 bottom-safe layout\n",
+      "stderr": "",
+      "error": null
+    }
+  ],
+  "suites": 34,
+  "syntax_files": 79,
+  "finished_at": "2026-11-29T05:35:56.193Z",
+  "passed": true
+}

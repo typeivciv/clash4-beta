@@ -24,6 +24,7 @@ function peerRoomMatchReadSnapshot(){
 }
 function peerRoomMatchClearPersisted(){peerRoomMatchSafeRemove(PEER_ROOM_MATCH_STORAGE)}
 
+// Spectators own neither seat. Decoy-contact events must mask both players’ R/P/S identities.
 function peerRoomMatchSpectatorPayload(state,version,events=[]){
   const revealAll=!!(state&&(state.winner||state.draw));
   const ps=projectDuelState(state,H,{revealAll});
@@ -32,7 +33,7 @@ function peerRoomMatchSpectatorPayload(state,version,events=[]){
     if(ps.lastMove)ps.lastMove={...ps.lastMove,type:null};
     ps.inventory={self:Object.fromEntries(T.map(type=>[type,0])),opponentTotal:0}
   }
-  return{ok:true,phase:'active',status:'active',seat:H,players:peerRoomMatchPlayers(),version,state:ps,events:projectEventsForViewer(events,H),updates:[],historyGap:false,spectator:true}
+  return{ok:true,phase:'active',status:'active',seat:H,players:peerRoomMatchPlayers(),version,state:ps,events:projectEventsForViewer(events,null),updates:[],historyGap:false,spectator:true}
 }
 function peerRoomMatchPayloadForSeat(seat,events=[]){
   const auth=peerRoomMatch.authority;if(!auth)return null;

@@ -3,8 +3,12 @@
   "version": "0.14.0",
   "private": true,
   "type": "module",
-  "engines": {"node": ">=18"},
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
-    "start": "node server/duel-server.mjs"
+    "start": "node server/duel-server.mjs",
+    "test": "node tools/verify-project.mjs",
+    "capabilities": "node tools/build-capability-matrix.mjs"
   }
 }

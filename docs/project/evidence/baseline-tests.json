@@ -1,0 +1,226 @@
+[
+  {
+    "suite": "tests/test-capture-presentation.mjs",
+    "exit_code": 0,
+    "seconds": 0.104,
+    "stdout": "PASS capture presentation: 24 canonical fixture/viewer/clock combinations, per-clash removal, final boards, cancellation, callback races, decoy and spectator privacy",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-direct-chat-generated.mjs",
+    "exit_code": 0,
+    "seconds": 0.075,
+    "stdout": "PASS generated Direct social/resume package: chat UI + mobile lifecycle transport recovery + host snapshot resync",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-direct-chat-v2-generated.mjs",
+    "exit_code": 0,
+    "seconds": 0.091,
+    "stdout": "PASS generated Universal Chat + Peer Room loader: cross-platform chat remains isolated while Multiplayer Foundation 0.19 loads as an experimental source module",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-direct-chat-v2.mjs",
+    "exit_code": 0,
+    "seconds": 0.063,
+    "stdout": "PASS Universal Chat + Multiplayer Foundation 0.19: simulated 4-seat authority, full-room rejection, seat reclaim, private projection isolation, authoritative chat, reconnect hooks, and host persistence stay outside gameplay rules",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-direct-chat.mjs",
+    "exit_code": 0,
+    "seconds": 0.059,
+    "stdout": "PASS Direct Duel social/resume 0.18.5: P2P chat isolation + mobile background heartbeat, signaling reconnect, transport rebuild, host snapshot resync",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-direct-connection-diagnostics.mjs",
+    "exit_code": 0,
+    "seconds": 0.06,
+    "stdout": "PASS connection evidence: selected route, candidate types and ICE errors without addresses or payloads; bounded history survives closed attempts",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-direct-duel-soak.mjs",
+    "exit_code": 0,
+    "seconds": 0.661,
+    "stdout": "PASS Direct Duel soak: 500 complete games, 10818 moves, 4098 combats, 1725 decoy contacts, 496 connect4, 4 clashmates, 0 draws, H wins 256, A wins 244, max 45 moves",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-direct-retry-isolation.mjs",
+    "exit_code": 0,
+    "seconds": 0.06,
+    "stdout": "PASS Direct retry isolation: retired packets, close, ICE and broker events cannot mutate a replacement session",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-direct-signaling.mjs",
+    "exit_code": 0,
+    "seconds": 0.231,
+    "stdout": "PASS one-scan Direct signaling / token isolation / state-blind contract",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-duel-clash-presentation.mjs",
+    "exit_code": 0,
+    "seconds": 0.063,
+    "stdout": "PASS clash presentation regression: 12 outcome cases + canonical symbols + responsive/theme/capture contracts",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-duel-client-contract.mjs",
+    "exit_code": 0,
+    "seconds": 0.059,
+    "stdout": "PASS duel client monotonic/order/recovery contract",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-duel-local-core.mjs",
+    "exit_code": 0,
+    "seconds": 0.262,
+    "stdout": "PASS local Duel authority (7500 moves, 0 combats, 300 games)",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-duel-mode-contract.mjs",
+    "exit_code": 0,
+    "seconds": 0.08,
+    "stdout": "PASS Multiplayer Alpha 0.20.11: five independent world themes + player colors + learner/networking contracts",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-duel-server-history.mjs",
+    "exit_code": 0,
+    "seconds": 0.256,
+    "stdout": "PASS duel server update history / ordered catch-up / Fog projection",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-duel-theme-events.mjs",
+    "exit_code": 0,
+    "seconds": 0.066,
+    "stdout": "PASS theme event states: five world-reactive clash/result palettes with independent player ownership colors",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-gameplay-flow.mjs",
+    "exit_code": 0,
+    "seconds": 0.072,
+    "stdout": "PASS gameplay flow: AI\u2192player Easy 850ms / learning 1150ms; capture hold 950ms / 1350ms; audited 292px HUD hierarchy",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-gameplay-v3.mjs",
+    "exit_code": 0,
+    "seconds": 0.061,
+    "stdout": "PASS Gameplay UI v3.0.18.1: board-first controls preserved; legacy clash fighter symbols protected",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-ios-chat-keyboard-generated.mjs",
+    "exit_code": 0,
+    "seconds": 0.065,
+    "stdout": "PASS generated mobile Direct Chat keyboard package: input-tap activation + viewport-safe ordering",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-ios-chat-keyboard.mjs",
+    "exit_code": 0,
+    "seconds": 0.057,
+    "stdout": "PASS mobile Direct Chat keyboard 0.18.7: input-tap keyboard activation, visualViewport tracking, safe-area support, no forced keyboard on open",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-peer-room-hardening.mjs",
+    "exit_code": 0,
+    "seconds": 0.074,
+    "stdout": "PASS Peer Room 0.19.1 Remove Player hardening: host captures, removes, and closes guest transport without relying on guest cleanup",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-peer-room-match-soak.mjs",
+    "exit_code": 0,
+    "seconds": 0.209,
+    "stdout": "PASS Peer Room shared-match soak: 160 complete matches, 4000 moves, 0 combats, 40 serialized host recoveries, zero Fog leaks",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-peer-room-match.mjs",
+    "exit_code": 0,
+    "seconds": 0.065,
+    "stdout": "PASS Peer Room 0.20 shared-match contract: persistent lobby, P1/P2 host authority, Fog-safe spectators, return-to-lobby lifecycle, host recovery snapshot, and deferred join UI",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-peer-room-polish.mjs",
+    "exit_code": 0,
+    "seconds": 0.067,
+    "stdout": "PASS Peer Room 0.20.2 polish: seat-owned distinct colors, immediate P2 drop preview with authoritative reconciliation, persisted host color restore, and persistent Return-to-Lobby navigation",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-peer-room-presentation-sync.mjs",
+    "exit_code": 0,
+    "seconds": 0.09,
+    "stdout": "PASS Peer Room 0.20.6 presentation sync contract: PREPARE/READY/GO receipt gating, NTP-style clock sampling, absolute rAF-driven drop/commit/event timing, canonical event rendering, and canonical-rule isolation.",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-peer-room-presentation.mjs",
+    "exit_code": 0,
+    "seconds": 0.076,
+    "stdout": "PASS Peer Room 0.20.3 presentation: P1/P2 share drop-event sequencing, optimistic P2 drops reconcile without replay, and live controls cannot collide with the turn banner",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-peer-room-recovery-nav.mjs",
+    "exit_code": 0,
+    "seconds": 0.071,
+    "stdout": "PASS Peer Room 0.20.7 recovery/nav: stale WebRTC attempts are retired, retries are single-flight, welcome resets recovery, manual retry is exposed, and Back routing stays outside canonical gameplay",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-peer-room-runtime.mjs",
+    "exit_code": 0,
+    "seconds": 0.072,
+    "stdout": "PASS Peer Room 0.20.1: live gameplay cannot reach hosted-server Duel and universal room chat routes host/guest traffic correctly",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-peer-room-scheduler.mjs",
+    "exit_code": 0,
+    "seconds": 0.073,
+    "stdout": "PASS dual-clock scheduler: stalled timers/frames, early callbacks, exactly-once dispatch, replacement and cancellation.",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-peer-room-transaction.mjs",
+    "exit_code": 0,
+    "seconds": 0.063,
+    "stdout": "PASS Peer Room 0.20.4 transaction: host and P2 each render exactly one drop per move, remote drops commit after presentation, and rematch stays in the room",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-private-duel-build.mjs",
+    "exit_code": 0,
+    "seconds": 0.101,
+    "stdout": "PASS generated Multiplayer Alpha 0.20.11 screen-consistency package (256 unique DOM ids, 6 script blocks; clash symbols preserved)",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-screen-consistency.mjs",
+    "exit_code": 0,
+    "seconds": 0.062,
+    "stdout": "PASS screen consistency 0.20.11: Home/Setup/Coin/Multiplayer focus, mode-aware Help, result focus, one tester modal, mobile Help geometry",
+    "stderr": ""
+  },
+  {
+    "suite": "tests/test-ui-consistency.mjs",
+    "exit_code": 0,
+    "seconds": 0.083,
+    "stdout": "PASS UI consistency 0.18.2: coin back-flow reset, true Home reset, equal Decoy geometry, themed coin contrast, 1366x768 bottom-safe layout",
+    "stderr": ""
+  }
+]
