@@ -23,7 +23,7 @@ This is a substantial working private game, **not yet a demonstrated finished pu
 
 ## Evidence and change discipline
 
-[Baseline tests](evidence/baseline-tests.json), [candidate verification](evidence/candidate-tests.json), [source inventory](evidence/source-inventory.json), and [desktop screenshots](evidence/screenshots.json) are evidence, not interchangeable claims. Source inspection establishes implementation, a VM fixture establishes its tested contract, a real browser establishes that browser scenario, and a phone report establishes that reported combination. None alone establishes every supported environment.
+[Baseline tests](evidence/baseline-tests.json), [candidate verification](evidence/candidate-tests.json), [source inventory](evidence/source-inventory.json), [CI/browser results](evidence/ci-results.json), and [desktop screenshots](evidence/screenshots.json) are evidence, not interchangeable claims. Source inspection establishes implementation, a VM fixture establishes its tested contract, a real browser establishes that browser scenario, and a phone report establishes that reported combination. None alone establishes every supported environment.
 
 Run `npm test` before promotion. The verifier discovers every `tests/test-*.mjs`, checks JavaScript syntax, validates the matrix and rebuilds both generated HTML outputs without drift. Browser transport/visual workflows and the physical-device/newcomer benchmarks remain separate gates. Update requirement status, finding, decisions and checkpoint with any substantive change. Never label a failed or unrun gate as passed because a deployment succeeds.
 

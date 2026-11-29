@@ -306,7 +306,7 @@
       "milestone": "M3",
       "origin": "visible user: rematch was switched to lobby",
       "source": "src/js/22-duel-postmatch.js",
-      "evidence": "tests/test-duel-client-contract.mjs",
+      "evidence": "current shared-room browser rematch passed; tests/test-duel-client-contract.mjs; full Direct/phone terminal matrix remains open",
       "acceptance": "Complete match \u2192 replay/review \u2192 rematch from both roles and spectator; accepting twice starts exactly one new match."
     },
     {
@@ -328,7 +328,7 @@
       "milestone": "M3",
       "origin": "visible capture timing request",
       "source": "src/js/47-capture-presentation.js",
-      "evidence": "tests/test-capture-presentation.mjs",
+      "evidence": "tests/test-capture-presentation.mjs; CI 24 scenarios / 56 captures, DOM removal 0\u201311ms after scheduled boundary; physical recordings remain open",
       "acceptance": "No early final-board snap; each captured piece removed at its clash boundary; measure actual Chromium/WebKit and phone result, not just virtual timers."
     },
     {
@@ -339,7 +339,7 @@
       "milestone": "M3",
       "origin": "visible Apple-only animation issue",
       "source": "src/js/44-drop-rendering.js",
-      "evidence": "source; prior browser test work",
+      "evidence": "CI Chromium/WebKit both roles/modes drop-paint passed; physical Apple/Android recordings remain open",
       "acceptance": "Same move trajectory/order and settled geometry on Apple/Android both roles; frame recordings with active timing profile attached."
     },
     {
@@ -526,7 +526,7 @@
       "milestone": "M3",
       "origin": "historical browser workflows; user phone evidence",
       "source": ".github/workflows/capture-timing.yml",
-      "evidence": "existing browser workflows; first audit PR install failure 46230027124; corrected pinned environment pending rerun",
+      "evidence": "evidence/ci-results.json: current capture/drop/reconnect/rematch/presentation CI passed; latest browsers and physical-device complete flows remain open",
       "acceptance": "Actual current candidate Chromium/WebKit/Firefox transport, terminal flow and timings recorded with artifacts; separate provider-dependent network results from deterministic rules."
     },
     {

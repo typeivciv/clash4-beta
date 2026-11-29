@@ -6,7 +6,7 @@ Reclone source; identify main/tag/live route; preserve owner's working phone/net
 
 ## M1 — protect privacy and make evidence persistent (audit candidate)
 
-Dependencies: M0. Fix reproduced spectator Decoy event leak. Add deterministic collision/projection fixtures and test discovery/build/syntax/matrix verification. Establish 63 requirements, findings, decisions, architecture, benchmarks and checkpoint in git. Acceptance: 34 Node suites, reproducible generated outputs and evidence report; no rules or transport configuration changes. This is the appropriate current verified milestone.
+Dependencies: M0. Fix reproduced spectator Decoy event leak. Add deterministic collision/projection fixtures and test discovery/build/syntax/matrix verification. Establish 63 requirements, findings, decisions, architecture, benchmarks and checkpoint in git. Acceptance: 34 Node suites, reproducible generated outputs and evidence report; no rules or transport configuration changes. This is the appropriate current verified milestone. Publication also exposed and corrected the floating browser runner/tool mismatch; all six CI workflows then passed, including 24 capture scenarios. Physical acceptance remains M3.
 
 ## M2 — close release and usability ambiguity (next)
 

@@ -19,7 +19,7 @@ User-reported phone/device/network connectivity, original GitHub-based hosting, 
 
 Start M2: inspect and fix screenshot 05 sidebar text collision, then verify screenshots at desktop/small viewport/zoom; reconcile Back/lobby/rematch labels and actual-candidate release job. Address keyboard/modal/live-board semantics with actual accessibility checks. Present canonical route/promotion and controller-ownership decisions before changing them.
 
-Then M3: browser/phone full-match capture/replay/rematch, resume/host-loss, cross-mode canonical fixtures, newcomer study, performance/AI knowledge, storage/hostile inputs, dependency notices, theme and audio acceptance. Current audit did not rerun real WebRTC browser E2E or physical phones. Use owner reports for the passed phone joins and mark remaining scenarios unrun.
+Then M3: browser/phone full-match capture/replay/rematch, resume/host-loss, cross-mode canonical fixtures, newcomer study, performance/AI knowledge, storage/hostile inputs, dependency notices, theme and audio acceptance. Initial desktop audit did not run WebRTC E2E; subsequent PR39 CI completed browser transport/capture/reconnect/rematch tests. No fresh physical phones were run. Use owner reports for the passed phone joins and mark remaining scenarios unrun.
 
 ## Resume instructions
 
@@ -28,3 +28,7 @@ Read this checkpoint, requirements.json, FINDINGS and latest git status/source. 
 ## CI follow-up during publication
 
 PR39 first browser run 46230027124 failed at dependency installation on Ubuntu 26.04; no browser test ran. The audit follow-up corrects all three browser workflow environments to Ubuntu 24.04, Node 22, Playwright 1.56.1, retaining the same game/test assertions. It also removes the older installer dependency advisory. See TOOLS and F-16 for evidence and exact risk scope. New browser run outcomes remain separate from the local 34-suite report and owner phone tests.
+
+## Final CI checkpoint
+
+All six workflows on `46c7ae0234164f2551b202336112760518763b13` passed after the runner/tool correction: Project Verification, Multiplayer Alpha CI, Peer Room Foundation CI, Peer Room Browser Playtest, Capture Timing Simulation (four jobs), and archived comparison (two jobs). See evidence/ci-results.json for run/job evidence. Current browser capture: 24 scenarios, 48 player views and 56 captured-piece observations; DOM removal 0–11ms late, sampled-paint p95 18ms/max 290ms. The 290ms outlier and missing physical device/performance acceptance remain open. Do not translate WebKit CI success into a fresh physical iPhone pass. Next milestone remains M2 with M3 device/learner/accessibility gates.
