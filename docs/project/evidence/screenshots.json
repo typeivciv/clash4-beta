@@ -1,0 +1,31 @@
+{
+  "source_url": "https://typeivciv.github.io/clash4-beta/multiplayer-alpha.html",
+  "capture": "current live desktop via cloud browser; 1363\u00d7936; audit 2026-11-28 Chicago",
+  "images": {
+    "01-home.png": {
+      "sha256": "e0db3065aaf995fdfc454997e797480dfc627b34331147c864e26b848dcd3b39",
+      "bytes": 70271
+    },
+    "02-multiplayer.png": {
+      "sha256": "3f204b862d5e0996196d9c07a8cab8dfe1141a05688727e2190980c514f08f1c",
+      "bytes": 56630
+    },
+    "03-advanced-options.png": {
+      "sha256": "f3ec4d349865acc738386d030cd1cb043f971b4adac3d4845fb6e37edc3b3209",
+      "bytes": 74663
+    },
+    "04-customize.png": {
+      "sha256": "cdb040570fcf597ed42cdd5290a5b2a1d6967aee4e67de8f3745eba587927381",
+      "bytes": 85335
+    },
+    "05-solo-match.png": {
+      "sha256": "7ca1f1f31aabbe80340a081b1d96defa0784df10c4564152d7722e855fc9a33b",
+      "bytes": 102441
+    },
+    "06-help.png": {
+      "sha256": "766bba2302a2a8b2e72f0065881eb2256366afff661a418b98e97eb938091a70",
+      "bytes": 109747
+    }
+  },
+  "contact_sheet": "desktop-audit.jpg is a resized derivative; PNG originals preserved"
+}
